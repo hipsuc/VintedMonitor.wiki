@@ -43,6 +43,7 @@ To install the dependencies, navigate to the cloned directory in Terminal or Com
 * proxies : If you want to use proxies , just call the proxies file name. If you want to run on localhost let it empty.
 
 5. Edit the `proxies/proxies.txt`
+
 "username:password:server:port" will have to be in this format
 
 6. Final step , Run the Python file `main.py`. You can use the following command:
