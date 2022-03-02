@@ -15,7 +15,9 @@ To install the dependencies, navigate to the cloned directory in Terminal or Com
 1. Clone or Download the repository
 
 Clone:
-git clone https://github.com/hipsuc/VintedMonitor.git
+
+`git clone https://github.com/hipsuc/VintedMonitor.git`
+
 
 Download: Click on the green `Code` button and click on `Download ZIP`. Then unzip this folder
 
