@@ -1,0 +1,54 @@
+# About the project
+
+The main goal is to make a `monitor` for the website [vinted](https://www.vinted.fr/) opensource.
+
+# Installation
+
+You will need [Python3+](https://www.python.org/downloads/) and pip install on your computer.
+
+To install the dependencies, navigate to the cloned directory in Terminal or Command Prompt and use the command :
+
+`pip install -r requirements.txt`
+
+# Basic steps
+
+1. Clone or Download the repository
+
+Clone:
+git clone https://github.com/hipsuc/VintedMonitor.git
+
+Download: Click on the green `Code` button and click on `Download ZIP`. Then unzip this folder
+
+2. Perform the installation described in #Installation.
+
+3. Start editting the `config.json` file to your specifications.
+* "webhook_link": "yourWebhookLink", for your discord webhook link.
+* "webhook_avatar": "yourWebhookAvatar", for your image on your webhook.
+* "webhook_name": "yourWebhookName", for the name on your webhook.
+* "delay": 20 for the delay between each request you can keep 20.
+
+4. Edit the `tasks.csv` to your specifications.
+
+![image](https://user-images.githubusercontent.com/86619424/156455565-2f8b53b7-e837-4165-83c9-dc93f78f9c07.png)
+
+* keyword : Will be your research query for example if you need to search new balance 327 just put new balance 327.
+* filter : To help your research just put the specific word in your keyword for example dunk low university blue , put dunk.
+* rpp : How many result by page but use default setting with 10.
+* min_price : Minimum price of the article.
+* max_price : Maximum price of the article.
+* min_seller_eval : Minimum seller evaluation , how many evaluations does the seller have right now.
+* min_seller_mark : Minimum seller mark , the mark is between 0 and 1 , with 1 the best.
+* proxies : If you want to use proxies , just call the proxies file name. If you want to run on localhost let it empty.
+
+5. Edit the `proxies/proxies.txt`
+"username:password:server:port" will have to be in this format
+
+6. Final step , Run the Python file `main.py`. You can use the following command:
+
+`python main.py`
+
+NOTE: The script needs to be running continuously for it to keep monitoring websites. As such, you should host it on a server.
+
+## Thanks 
+
+If you enjoyed the project , you can leave a star ⭐ 
