@@ -4,7 +4,7 @@ The main goal is to make a `monitor` for the website [vinted](https://www.vinted
 
 # Installation
 
-You will need [Python3+](https://www.python.org/downloads/) and pip install on your computer.
+You will need [Python3+](https://www.python.org/downloads/) and pip installed on your computer.
 
 To install the dependencies, navigate to the cloned directory in Terminal or Command Prompt and use the command :
 
