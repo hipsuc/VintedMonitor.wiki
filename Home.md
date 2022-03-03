@@ -1,6 +1,6 @@
 # About the project
 
-The main goal is to make a `monitor` for the website [vinted](https://www.vinted.fr/) opensource.
+The main goal is to make an open-source `monitor` for the website [vinted](https://www.vinted.fr/).
 
 # Installation
 
