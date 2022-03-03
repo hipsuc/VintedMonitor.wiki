@@ -27,7 +27,7 @@ To install the dependencies, navigate to the cloned directory in Terminal or Com
 * "webhook_link": "yourWebhookLink", for your discord webhook link.
 * "webhook_avatar": "yourWebhookAvatar", for your image on your webhook.
 * "webhook_name": "yourWebhookName", for the name on your webhook.
-* "delay": 20 for the delay between each request you can keep 20.
+* "delay": 20 for the delay in seconds between each request you can keep 20.
 
 4. Edit the `tasks.csv` to your specifications.
 
@@ -35,7 +35,7 @@ To install the dependencies, navigate to the cloned directory in Terminal or Com
 
 * keyword : Will be your research query for example if you need to search new balance 327 just put new balance 327.
 * filter : To help your research just put the specific word in your keyword for example dunk low university blue , put dunk.
-* rpp : How many result by page but use default setting with 10.
+* rpp : How many results per page but use default setting 10.
 * min_price : Minimum price of the article.
 * max_price : Maximum price of the article.
 * min_seller_eval : Minimum seller evaluation , how many evaluations does the seller have right now.
