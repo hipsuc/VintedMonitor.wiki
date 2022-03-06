@@ -34,13 +34,15 @@ To install the dependencies, navigate to the cloned directory in Terminal or Com
 ![image](https://user-images.githubusercontent.com/86619424/156455565-2f8b53b7-e837-4165-83c9-dc93f78f9c07.png)
 
 * keyword : Will be your research query for example if you need to search new balance 327 just put new balance 327.
-* filter : To help your research just put the specific word in your keyword for example dunk low university blue , put dunk.
+* filter [optional] : To help your research just put the specific word in your keyword for example dunk low university blue , put dunk.
 * rpp : How many results per page but use default setting 10.
-* min_price : Minimum price of the article.
-* max_price : Maximum price of the article.
-* min_seller_eval : Minimum seller evaluation , how many evaluations does the seller have right now.
-* min_seller_mark : Minimum seller mark , the mark is between 0 and 1 , with 1 the best.
-* proxies : If you want to use proxies , just call the proxies file name. If you want to run on localhost let it empty.
+* min_price [optional] : Minimum price of the article.
+* max_price [optional] : Maximum price of the article.
+* sizes [optional] : Size filter, use the format `size1;size2;size3`.
+* min_seller_eval [optional] : Minimum seller evaluation , how many evaluations does the seller have right now.
+* min_seller_mark [optional] : Minimum seller mark , the mark is between 0 and 1 , with 1 the best.
+* proxies [optional] : If you want to use proxies , just call the proxies file name. If you want to run on localhost let it empty.
+* webhook [optional] : Custom webhook for each task. If you let it empty, it will use the webhook in your config.json file.
 
 5. Edit the `proxies/proxies.txt`
 
