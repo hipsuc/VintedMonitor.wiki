@@ -31,7 +31,7 @@ To install the dependencies, navigate to the cloned directory in Terminal or Com
 
 4. Edit the `tasks.csv` to your specifications.
 
-![image](https://user-images.githubusercontent.com/86619424/156455565-2f8b53b7-e837-4165-83c9-dc93f78f9c07.png)
+![image](https://user-images.githubusercontent.com/66415744/156937262-59594261-3d7b-462f-a211-3fd12cc5a86d.png)
 
 * keyword : Will be your research query for example if you need to search new balance 327 just put new balance 327.
 * filter [optional] : To help your research just put the specific word in your keyword for example dunk low university blue , put dunk.
